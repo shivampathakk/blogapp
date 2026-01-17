@@ -1,0 +1,62 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Sample User Name",
+      "email": "sample@example.com",
+      "phone": "9999999999",
+      "password": "123456",
+      "profileImage": "",
+      "address": ""
+    },
+    {
+      "id": "089d",
+      "name": "Raman singh",
+      "email": "shivam@gmail.com",
+      "phone": "8574853454",
+      "password": "123456a",
+      "profileImage": "file:///data/user/0/com.blogapp/cache/rn_image_picker_lib_temp_c3857532-d4ea-4505-a7c7-32781ab8283d.jpg",
+      "address": ""
+    },
+    {
+      "id": "61a2",
+      "name": "Raman singh",
+      "email": "raman@gmail.com",
+      "phone": "9918924081",
+      "password": "Balaji@16",
+      "profileImage": "",
+      "address": ""
+    },
+    {
+      "id": "e63a",
+      "name": "asdd asdfsdf",
+      "email": "aws@gmail.com",
+      "phone": "5483773884",
+      "password": "123456",
+      "profileImage": "",
+      "address": ""
+    }
+  ],
+  "posts": [
+    {
+      "id": "df8d",
+      "userId": "089d",
+      "title": "erastry",
+      "description": "SAERSDFH",
+      "image": "file:///data/user/0/com.blogapp/cache/rn_image_picker_lib_temp_2be71021-2cf5-4aad-902d-1b589690369e.jpg",
+      "likeCount": 0,
+      "likesBy": [],
+      "createdAt": "2026-01-17T08:15:33.179Z"
+    },
+    {
+      "id": "dd60",
+      "userId": "61a2",
+      "title": "sdfghdf",
+      "description": "gfdshg",
+      "image": "",
+      "likeCount": 0,
+      "likesBy": [],
+      "createdAt": "2026-01-17T08:21:47.177Z"
+    }
+  ]
+}
